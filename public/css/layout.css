@@ -1,0 +1,91 @@
+/* Sidebar, main panel and header */
+.sidebar,
+.main {
+  border-radius: 26px;
+  background: var(--panel);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(14px);
+}
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 250px;
+  padding: 20px 14px;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 6px;
+  font-size: 20px;
+  font-weight: 700;
+}
+.logo .orb {
+  width: 28px;
+  height: 28px;
+}
+.new-chat {
+  padding: 11px;
+  border-radius: 14px;
+  background: var(--gradient);
+  color: var(--bg);
+  font-weight: 700;
+}
+.history {
+  flex: 1;
+  overflow: auto;
+}
+.history button {
+  display: block;
+  width: 100%;
+  padding: 9px 12px;
+  overflow: hidden;
+  border-radius: 12px;
+  color: var(--mute);
+  text-align: left;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.history button.active {
+  background: var(--soft);
+  box-shadow: inset 3px 0 var(--cyan);
+  color: var(--ink);
+  font-weight: 600;
+}
+.main {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+}
+.main::before {
+  content: '';
+  position: absolute;
+  inset: -20%;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(circle at 20% 80%, #38e1ff22, transparent 35%),
+    radial-gradient(circle at 80% 20%, #d46bff26, transparent 35%);
+  animation: drift 14s ease-in-out infinite alternate;
+}
+.topbar {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 14px 18px;
+}
+.topbar button {
+  padding: 7px 14px;
+  border-radius: 12px;
+  background: var(--soft);
+  font-size: 13px;
+  font-weight: 600;
+}
+#menu {
+  display: none;
+  margin-right: auto;
+}

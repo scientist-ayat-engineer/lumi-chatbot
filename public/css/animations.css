@@ -1,0 +1,40 @@
+/* Keyframes */
+@keyframes drift {
+  to {
+    transform: translate(4%, -3%) rotate(6deg);
+  }
+}
+@keyframes breathe {
+  50% {
+    transform: scale(1.07);
+  }
+}
+@keyframes spin {
+  from {
+    transform: rotateX(70deg) rotateZ(0);
+  }
+  50% {
+    transform: rotateX(70deg) rotateY(40deg) rotateZ(180deg);
+  }
+  to {
+    transform: rotateX(70deg) rotateZ(360deg);
+  }
+}
+@keyframes flow {
+  to {
+    background-position: 250%;
+  }
+}
+@keyframes hop {
+  50% {
+    transform: translateY(-6px);
+    opacity: 0.4;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before {
+    animation: none !important;
+    transition: none !important;
+  }
+}

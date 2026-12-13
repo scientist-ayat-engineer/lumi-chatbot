@@ -1,0 +1,109 @@
+/* Welcome screen: 3D orb, heading and suggestion cards */
+.orb {
+  flex: none;
+  border-radius: 50%;
+  background: radial-gradient(circle at 32% 28%, #fff, var(--cyan) 30%, #5b3df5 65%, var(--pink));
+}
+.hero {
+  margin: auto 0;
+  text-align: center;
+}
+.stage {
+  display: grid;
+  place-items: center;
+  height: 200px;
+  margin-bottom: 8px;
+  perspective: 700px;
+}
+.core {
+  display: grid;
+  place-items: center;
+  transform-style: preserve-3d;
+  transition: transform 0.2s;
+}
+.core > * {
+  grid-area: 1/1;
+}
+.core .orb {
+  width: 84px;
+  height: 84px;
+  box-shadow:
+    0 0 40px var(--cyan),
+    0 0 90px var(--violet);
+  animation: breathe 4s ease-in-out infinite;
+}
+.ring {
+  width: 170px;
+  height: 170px;
+  border: 2px solid #38e1ff99;
+  border-radius: 50%;
+  box-shadow:
+    0 0 18px #38e1ff88,
+    inset 0 0 18px #38e1ff55;
+  animation: spin 7s linear infinite;
+}
+.ring:nth-child(2) {
+  width: 145px;
+  height: 145px;
+  border-color: #d46bffaa;
+  box-shadow: 0 0 18px #d46bff88;
+  animation-duration: 5s;
+  animation-direction: reverse;
+}
+.ring:nth-child(3) {
+  width: 200px;
+  height: 200px;
+  border-style: dashed;
+  animation-duration: 12s;
+}
+.hero h1 {
+  background: linear-gradient(90deg, #fff, var(--cyan), var(--pink), #fff) 0/250%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  font-size: clamp(26px, 4vw, 40px);
+  line-height: 1.2;
+  animation: flow 8s linear infinite;
+}
+.hero p {
+  margin: 8px 0 28px;
+  color: var(--mute);
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+  text-align: left;
+}
+.cards button {
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--soft);
+  color: var(--mute);
+  font-size: 13px;
+  text-align: left;
+  transition: 0.15s;
+}
+.cards button:hover {
+  transform: translateY(-3px);
+  border-color: var(--cyan);
+  box-shadow: 0 0 28px #38e1ff55;
+}
+.cards i {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  background: var(--soft);
+  font-size: 18px;
+  font-style: normal;
+}
+.cards b {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--ink);
+  font-size: 14px;
+}

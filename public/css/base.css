@@ -1,0 +1,36 @@
+/* Reset and page defaults */
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+body {
+  display: flex;
+  gap: 16px;
+  height: 100vh;
+  height: 100dvh;
+  padding: 16px;
+  color: var(--ink);
+  background: radial-gradient(circle at 60% 20%, #1c2278, var(--bg) 62%);
+  font:
+    15px/1.6 'Plus Jakarta Sans',
+    system-ui,
+    sans-serif;
+}
+button {
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+button:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 2px;
+}
+#sky {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}

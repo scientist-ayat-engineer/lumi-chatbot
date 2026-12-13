@@ -1,0 +1,82 @@
+/* Formatted replies */
+.bot > div {
+  min-width: 0;
+  flex: 1;
+}
+
+.markdown {
+  white-space: normal;
+}
+
+.markdown > * {
+  margin-bottom: 12px;
+}
+
+.markdown h3 {
+  margin-top: 18px;
+  color: var(--cyan);
+  font-size: 17px;
+}
+
+.markdown ul,
+.markdown ol {
+  padding-left: 22px;
+}
+
+.markdown hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+
+.markdown :not(pre) > code {
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: #38e1ff1f;
+  font-family: Consolas, monospace;
+}
+
+.code-box {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #050617;
+}
+
+.code-bar {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 14px;
+  background: var(--soft);
+  color: var(--mute);
+  font-size: 12px;
+}
+
+.code-bar button {
+  color: var(--cyan);
+  font-size: 12px;
+}
+
+.code-box pre {
+  overflow-x: auto;
+  padding: 14px;
+  font: 14px/1.6 Consolas, monospace;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+.markdown table {
+  border-collapse: collapse;
+}
+
+.markdown th,
+.markdown td {
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  text-align: left;
+}
+
+.log {
+  scrollbar-color: #7aa2ff55 transparent;
+}

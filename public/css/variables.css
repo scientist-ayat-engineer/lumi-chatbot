@@ -1,0 +1,14 @@
+/* Colours and shared values */
+:root {
+  --panel: #0e1138cc;
+  --soft: #ffffff0f;
+  --ink: #eaf0ff;
+  --mute: #9ea8d8;
+  --line: #7aa2ff3d;
+  --bg: #04051a;
+  --cyan: #38e1ff;
+  --violet: #a855f7;
+  --pink: #d46bff;
+  --gradient: linear-gradient(120deg, var(--cyan), var(--violet));
+  --shadow: 0 0 0 1px #7aa2ff33, 0 20px 70px #0009;
+}

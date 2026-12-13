@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lumi AI</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/variables.css" />
+    <link rel="stylesheet" href="/css/base.css" />
+    <link rel="stylesheet" href="/css/layout.css" />
+    <link rel="stylesheet" href="/css/hero.css" />
+    <link rel="stylesheet" href="/css/chat.css" />
+    <link rel="stylesheet" href="/css/markdown.css" />
+    <link rel="stylesheet" href="/css/animations.css" />
+    <link rel="stylesheet" href="/css/responsive.css" />
+  </head>
+  <body>
+    <canvas id="sky" aria-hidden="true"></canvas>
+    <aside class="sidebar" id="sidebar">
+      <div class="logo"><span class="orb"></span>Lumi</div>
+      <button class="new-chat" id="new">Start a new chat</button>
+      <nav class="history" id="history" aria-label="Chat history"></nav>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <button id="menu">Menu</button><button id="export">Export chat</button>
+      </header>
+      <div class="log" id="log" aria-live="polite"></div>
+      <form class="composer" id="form">
+        <textarea
+          id="input"
+          rows="1"
+          placeholder="Ask Lumi anything"
+          aria-label="Message"
+        ></textarea
+        ><button type="button" class="mic" id="mic">Speak</button
+        ><button type="submit" class="send">Send ↑</button>
+      </form>
+      <p class="note">Lumi can make mistakes. Check important information.</p>
+    </main>
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

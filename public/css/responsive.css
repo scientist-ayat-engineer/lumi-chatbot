@@ -1,0 +1,26 @@
+/* Small screens */
+@media (max-width: 760px) {
+  body {
+    padding: 0;
+  }
+  .sidebar {
+    display: none;
+    position: fixed;
+    inset: 0 25% 0 0;
+    z-index: 2;
+    border-radius: 0 26px 26px 0;
+    background: #0e1138;
+  }
+  .sidebar.open {
+    display: flex;
+  }
+  .main {
+    border-radius: 0;
+  }
+  .stage {
+    height: 170px;
+  }
+  #menu {
+    display: block;
+  }
+}
